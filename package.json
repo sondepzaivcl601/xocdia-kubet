@@ -1,0 +1,24 @@
+{
+  "name": "xocdia-live-hub",
+  "version": "1.2.0",
+  "description": "XocDia Live Hub - SignalR 1.2 client + Flask API server (Python)",
+  "private": true,
+  "scripts": {
+    "start": "python xocdia.py",
+    "check": "python -m py_compile xocdia.py",
+    "setup": "pip install -r requirements.txt",
+    "token": "curl -X POST http://127.0.0.1:4199/api/token -H \"Content-Type: application/json\" -d @token.json"
+  },
+  "keywords": [
+    "xocdia",
+    "signalr",
+    "websocket",
+    "flask",
+    "live-hub"
+  ],
+  "author": "HACRKE",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
